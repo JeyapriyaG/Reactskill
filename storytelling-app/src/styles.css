@@ -1,0 +1,154 @@
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  background: linear-gradient(135deg, #e0e7ff, #fdf2f8);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Main heading */
+.main-title {
+  font-size: 3rem;
+  color: #4B0082;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Grid layout */
+.story-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Story cards */
+.story-card {
+  background: #fff0f6;
+  border-radius: 15px;
+  padding: 20px;
+  width: 260px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.story-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.story-card img.story-thumbnail {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  user-select: none;
+}
+
+.story-card h3 {
+  font-size: 1.2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.story-card p {
+  color: #555;
+  font-size: 1rem;
+  text-align: left;
+  flex-grow: 1;
+}
+
+/* Story view */
+.story-view {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.story-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.story-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  user-select: none;
+}
+
+.story-full {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Buttons */
+.story-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.read-btn, .back-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.read-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.read-btn:hover {
+  background-color: #43a047;
+}
+
+.back-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.back-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .story-card {
+    width: 90%;
+  }
+
+  .story-buttons {
+    flex-direction: column;
+  }
+}
